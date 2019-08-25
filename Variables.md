@@ -13,17 +13,17 @@ By what a variable consists of, declaration of variables consist of those compon
 
 `money = 100`
 
-That example can be interpreted as: "Declare a variable called money with the value of 100".
+> That example can be interpreted as: "Declare a variable called money with the value of 100".
 
 In that example, we can see that it consists of 3 components: **identifier**, **operator**, and **value**. `money` is the identifier, `=` is the operator, and `100` is the value.
 
-## Accessing (Getting)
+## Accessing/Getting
 
 Accessing the value of a variable can be done by mentioning the identifier. Let's see the example below:
 
 `hint format ["%1", money]`
 
-That example can be interpreted as: "Show hint that tells the value of the money variable".
+> That example can be interpreted as: "Show hint that tells the value of the money variable".
 
 In that example, we can see that the money variable is accessed by the `format` command to get its value. In order to prove it, let's try to execute the example below:
 
@@ -34,4 +34,12 @@ hint format ["%1", money];
 
 When we try to execute that block of code, we get this result:
 
-By the result above, we can see that the hint represents the value of the money variable, which is 100.
+x
+
+By the result above, we can see that the hint tells the value of the money variable, which is 100.
+
+## Changing/Setting
+
+We can set the value of a variable in two ways. By setting it directly, or increase, decrease, multiply, and divide the value.
+
+- Direct setting: The value of the variable is set as the va
