@@ -42,4 +42,5 @@ By the result above, we can see that the hint tells the value of the money varia
 
 We can set the value of a variable in two ways. By setting it directly, or increase, decrease, multiply, and divide the value.
 
-- Direct setting: The value of the variable is set as the va
+- Direct setting: The value of the variable is set as the given value.
+- Non-direct setting: The value of the variable is either increased, decreased, multiplied, or divided as much as the value given.
