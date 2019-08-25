@@ -17,4 +17,4 @@ Here are short steps to create our first Hello World! script in Arma 3:
 
 Once you play the game, you will see a message popping from below the top-right corner HUD says "Hello World!" with a sound.
 
-![](https://imgur.com/a/flyEeQt)
+![](https://imgur.com/z6HEzrc)
