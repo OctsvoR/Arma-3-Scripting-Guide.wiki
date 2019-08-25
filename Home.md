@@ -11,7 +11,7 @@ Here are short steps to create our first Hello World! script in Arma 3:
 1. Open up Arma 3 mission editor
 2. Put in NATO Rifleman to the map
 3. Double click the Rifleman to open Attributes...
-4. On the init of the Rifleman, put in: `hint "Hello World!;"`
+4. On the init of the Rifleman, put in: `hint "Hello World!";`
 5. Click OK
 6. Play the game
 
