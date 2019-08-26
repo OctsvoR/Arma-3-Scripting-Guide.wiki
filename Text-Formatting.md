@@ -35,3 +35,5 @@ x
 By the result above, we can see that the hint shows a message that says "Health: 100, Ammo: 30".
 
 So, by those given examples, we can conclude that `%1` refers to the 2nd parameter, `%2` refers to the 3rd parameter, and so on.
+
+The implementation of the `format` command isn't always applied for the `hint` command. It can be implemented into any command that needs to pass a string data type in.
