@@ -1,6 +1,6 @@
 # Variables
 
-Variables allow us to **store data temporarily** that can be accessed or changed later. 
+Variables allow us to **store data temporarily** that can be accessed (get) or changed (set) later. 
 
 ## Declaration
 
@@ -17,15 +17,15 @@ By what a variable consists of, declaration of variables consist of those compon
 
 In that example, we can see that it consists of 3 components: **identifier**, **operator**, and **value**. `money` is the identifier, `=` is the operator, and `100` is the value.
 
-## Accessing/Getting
+## Getting
 
-Accessing the value of a variable can be done by mentioning the identifier. Let's see the example below:
+Getting the value of a variable can be done by mentioning the identifier. Let's see the example below:
 
 `hint format ["%1", money]`
 
 > That example can be interpreted as: "Show hint that tells the value of the money variable".
 
-In that example, we can see that the money variable is accessed by the `format` command to get its value. In order to prove it, let's try to execute the example below:
+In that example, we can see that the money variable is obtained by the `format` command to get its value. In order to prove it, let's try to execute the example below:
 
 ```
 money = 100;
@@ -38,9 +38,7 @@ x
 
 By the result above, we can see that the hint tells the value of the money variable, which is 100.
 
-## Changing/Setting
+##  Setting
 
-We can set the value of a variable in two ways. By setting it directly, or increase, decrease, multiply, and divide the value.
+Setting the value of a variable can be done in a similar way as declaring variable, which is by mentioning the identifier followed by an operator and a value. The only difference is the time of when do we set the value, is it done for the first time or not?
 
-- Direct setting: The value of the variable is set as the given value.
-- Non-direct setting: The value of the variable is either increased, decreased, multiplied, or divided as much as the value given.
