@@ -9,8 +9,8 @@ The syntax of the `format` command is really simple:
 Here's the explanation of what those parameters are:
 
 - `formatString` is a string that contains text and/or references to the next passed parameters. The references are written as `%1`, `%2`, and so on.
-- `var1` is the parameter referenced by `%1`.
-- `var2` is the parameter referenced by `%2`, and so on.
+- `var1` is a variable referenced by `%1`.
+- `var2` is a variable referenced by `%2`, and so on.
 
 ## Implementation
 
