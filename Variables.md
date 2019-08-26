@@ -40,5 +40,5 @@ By the result above, we can see that the hint tells the value of the money varia
 
 ##  Setting
 
-Setting the value of a variable can be done in a similar way as declaring variable, which is by mentioning the identifier followed by an operator and a value. The difference between setting the value of a variable and declaring a variable is when do we set the value, is it done for the first time or not?
+Setting the value of a variable can be done in a similar way as declaring variable, which is by mentioning the identifier followed by an operator and a value. What differs from declaring a variable is when do we set the value, is it done for the first time or not?
 
